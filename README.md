@@ -41,7 +41,7 @@ Eine moderne Webapplikation für ein italienisches Restaurant mit Online-Bestell
 
 ## 🚀 Live Demo
 
-👉 **[https://bestellapp.viktor-wilhelm.de/](https://bestellapp.viktor-wilhelm.de/)**
+👉 **[https://bestellapp.wilhelm-global.com/](https://bestellapp.wilhelm-global.com/)**
 
 ## 🛠️ Technologien
 
@@ -96,8 +96,8 @@ Mampfen-rando/
 1. **Repository klonen**
 
    ```bash
-   git clone https://github.com/viktor-wilhelm/Mampfen-rando.git
-   cd Mampfen-rando
+   git clone https://github.com/viktor-wilhelm/Bestellapp.git
+   cd Bestellapp
    ```
 
 2. **Live Server starten**
@@ -165,13 +165,13 @@ Mampfen-rando/
 
 ## 📝 Lizenz
 
-Dieses Projekt steht unter der [MIT Lizenz](LICENSE).
+Dieses Projekt steht unter der MIT Lizenz.
 
-## � Contact
+## 📬 Contact
 
 **Viktor Wilhelm**
 
-- 📧 Email: [hello@viktor-wilhelm.de](mailto:hello@viktor-wilhelm.de)
+- 📧 Email: [contact@wilhelm-global.com](mailto:contact@wilhelm-global.com)
 - 🐙 GitHub: [viktor-wilhelm](https://github.com/viktor-wilhelm)
 - 💼 LinkedIn: [viktor-wilhelm](https://www.linkedin.com/in/viktor-wilhelm)
 
