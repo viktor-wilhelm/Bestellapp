@@ -42,7 +42,7 @@ let navigateToContact = () => {
  * Navigates to the privacy page
  */
 let navigateToPrivacy = () => {
-  loadContent("templates/privacy-content.html", "privacy");
+  loadContent("templates/datenschutz-content.html", "privacy");
 };
 
 /**
